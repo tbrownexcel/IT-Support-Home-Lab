@@ -1,108 +1,98 @@
-# Network Troubleshooting Lab
 
-## 🎯 Scenario
-User reports: "No internet connection"
+# 🖥️ IT Support Home Lab
 
-## 🔍 Steps Taken
+## 🎯 Overview
+This repository showcases a collection of hands-on IT support labs built in a virtual environment using Oracle VirtualBox.
 
-### 1. Check IP Configuration
-**Command:**
-```bash
-ipconfig
-```
-
-**Result:**
-- No valid IP address detected  
+The purpose of this project is to simulate real-world IT support scenarios and demonstrate practical troubleshooting, system administration, and helpdesk workflows.
 
 ---
 
-### 2. Test Network Connectivity
-**Command:**
-```bash
-ping 8.8.8.8
-```
-
-**Result:**
-- Request timed out  
-- 100% packet loss  
+## 🛠️ Technologies Used
+- Windows 10 / Windows Server 2022  
+- Oracle VirtualBox  
+- Command Line (CMD / PowerShell)  
+- Active Directory (AD DS)  
+- Networking Tools (`ipconfig`, `ping`, `nslookup`)  
 
 ---
 
-### 3. Check DNS Resolution
-**Command:**
-```bash
-nslookup google.com
-```
+## 📂 Projects Included
 
-**Result:**
-- DNS server not responding  
-- Name resolution failed  
+### 🔌 01 - Network Troubleshooting
+- Diagnosed "no internet connection" issue  
+- Performed connectivity tests using `ping`  
+- Identified and fixed disabled network adapter  
 
 ---
 
-## 🛠️ Root Cause
-- The **network adapter was disabled**
+### 📁 02 - Shared Folders
+- Configured shared folders between virtual machines  
+- Managed permissions and user access  
 
 ---
 
-## 🔧 Solution
-- Opened **Network Connections**  
-- Right-clicked Ethernet adapter  
-- Clicked **Enable**
+### 🔑 03 - Password Reset
+- Reset user account passwords using Command Prompt  
+- Resolved permission issues (Access Denied → Admin CMD)  
+- Practiced real-world account recovery scenarios  
 
 ---
 
-## 📈 Result
-- Internet connection restored  
-- Valid IP address assigned  
-- Successful ping to google.com  
+### 🖥️ 04 - Remote Support
+- Simulated remote desktop troubleshooting  
+- Assisted users in a remote environment  
+
+---
+
+### 🏢 05 - Active Directory Lab
+- Installed and configured Domain Controller  
+- Created and managed users & groups  
+- Applied Group Policy Objects (GPOs)  
+
+---
+
+### 🎫 06 - Ticket System Simulation
+- Simulated real-world IT support tickets  
+- Documented issue → diagnosis → resolution → result  
+- Included screenshots for each scenario  
+
+---
+
+## 🧠 Skills Demonstrated
+- IT Troubleshooting  
+- Networking Fundamentals  
+- Active Directory Administration  
+- Helpdesk Workflow & Ticket Handling  
+- Problem Solving & Root Cause Analysis  
+
+---
+
+## 🔧 Lab Environment
+All labs were built and tested in a virtual environment using Oracle VirtualBox.
+
+- Multiple virtual machines  
+- Simulated enterprise-like setup  
+- Realistic troubleshooting scenarios  
+
+## 🗺️ Lab Architecture
+<img width="1919" height="1021" alt="image" src="https://github.com/user-attachments/assets/3894191d-1fda-4dfc-be0f-b3de1aea7a69" />
+
+
+---
+
+## 💡 Key Learnings
+- Step-by-step troubleshooting methodology  
+- Importance of structured documentation  
+- Hands-on experience with real IT tools  
+- Understanding of common IT support issues  
 
 ---
 
 ## 📸 Screenshots
-### 🔌 Network Status – Not Connected
-<img width="795" height="633" alt="1" src="https://github.com/user-attachments/assets/fbfa1819-efb2-4fdd-bd23-0c4bb85b6b34" />
-
-
-
-### ❌ Initial Tests (IP, Ping, DNS Failure)
-<img width="919" height="489" alt="Screenshot_1" src="https://github.com/user-attachments/assets/254549f0-44cf-41b2-b9d8-b8786e338856" />
-
-
-
-
-
-### ⚙️ Network Adapter Disabled
-<img width="785" height="587" alt="Screenshot_2" src="https://github.com/user-attachments/assets/6591da65-f1d4-4986-a525-d08fc85425b5" />
-
-
-### ✅ Final Verification (Connection Restored)
-<img width="925" height="602" alt="Screenshot_3" src="https://github.com/user-attachments/assets/9c49e44d-f53e-4ae2-ab92-c31f3cc7f67d" />
-
-
-
-
-
-## 💡 Key Learnings
-- How to troubleshoot network issues step-by-step  
-- Importance of IP configuration and DNS  
-- How to identify the root cause quickly  
+Screenshots are included in each project folder to demonstrate the troubleshooting process and final results.
 
 ---
 
-## 🧠 Troubleshooting Methodology
-1. Identify the problem  
-2. Check IP configuration  
-3. Test connectivity  
-4. Analyze DNS  
-5. Identify root cause  
-6. Apply fix  
-7. Verify solution  
 
----
 
-## 🚀 Why This Project Matters
-This lab demonstrates:
-- Real-world IT support troubleshooting  
-- Use of essential networking tools (`ipconfig`, `ping`, `nslookup`)  
-- Logical problem-solving approach used in Helpdesk roles  
