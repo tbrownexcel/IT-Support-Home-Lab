@@ -92,11 +92,44 @@ Results:
 - Internet connectivity restored.
 - Successful ping to google.com.
 
+
 ## 📸 Screenshots
 
-Screenshots will be added to document the
-initial failure, troubleshooting process,
-root cause, and successful resolution.
+### 1. Network Disconnected
+
+Initial network connectivity issue.
+
+![Network Disconnected](Screenshots/01-network-disconnected.png)
+
+---
+
+### 2. Initial Network Diagnostics
+
+Testing IP configuration, connectivity,
+and DNS resolution.
+
+![Initial Diagnostics](Screenshots/02-initial-diagnostics.png)
+
+---
+
+### 3. Root Cause - Network Adapter Disabled
+
+Identified the disabled Ethernet adapter
+as the root cause of the connectivity issue.
+
+![Network Adapter Disabled](Screenshots/Network%20Adapter%20Disabled.png)
+
+---
+
+### 4. Final Verification - Connection Restored
+
+Successful restoration of network connectivity
+after enabling the Ethernet adapter.
+
+![Connection Restored](Screenshots/04-connection-restored.png)
+
+---
+
 
 ## 🧠 Troubleshooting Methodology
 
