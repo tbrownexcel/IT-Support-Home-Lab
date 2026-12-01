@@ -74,10 +74,49 @@ and select Set Password.
 Sign in using the temporary password and
 change it when prompted.
 
+
 ## 📸 Screenshots
 
-Screenshots will be added after completing
-the hands-on lab.
+### 1. Failed Login Attempt
+
+Simulated a user reporting an incorrect password.
+
+![Failed Login](Screenshots/04-failed-login.png)
+
+---
+
+### 2. Administrator Password Reset
+
+Performed an authorized password reset using
+Computer Management and Local Users and Groups.
+
+![Password Reset](Screenshots/reset%20password.png)
+
+
+✅ Completed - Password reset and successful
+user authentication verified.
+
+### Final Verification
+
+Command: `whoami`
+
+Result: `client01\labuser`
+
+The user successfully regained access to
+the Windows 11 workstation after an
+administrator-assisted password reset
+and mandatory password change.
+
+---
+
+### 3. Mandatory Password Change
+
+Verified that the user was required to change
+the temporary password before signing in.
+
+![Password Change Prompt](Screenshots/IT%20Support%20again.png)
+
+---
 
 ## 💼 Technical Skills Demonstrated
 
