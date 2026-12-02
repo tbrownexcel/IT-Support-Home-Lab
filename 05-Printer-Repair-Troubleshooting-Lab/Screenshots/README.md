@@ -13,7 +13,7 @@ LaserJet Pro M404dn displaying an offline status,
 with documents unable to print.
 
 <p align="center">
-  <img src="Screenshots/01-printer-offline.png"
+  <img src="./Screenshots/01-printer-offline.png"
        alt="Printer Offline Status"
        width="100%">
 </p>
@@ -33,7 +33,7 @@ and TCP port 9100 connectivity.
 - `Test-NetConnection 192.168.1.50 -Port 9100`
 
 <p align="center">
-  <img src="Screenshots/02-network-connectivity.png"
+  <img src="./Screenshots/02-network-connectivity.png"
        alt="Network Connectivity Testing"
        width="100%">
 </p>
@@ -47,7 +47,7 @@ or pending print jobs. Affected documents are
 canceled with authorization.
 
 <p align="center">
-  <img src="images/03-print-queue.png"
+  <img src="./Screenshots/03-print-queue.png"
        alt="Print Queue Troubleshooting"
        width="100%">
 </p>
@@ -67,7 +67,7 @@ normal print processing.
 - `Get-Service Spooler`
 
 <p align="center">
-  <img src="images/04-print-spooler.png"
+  <img src="./Screenshots/04-print-spooler.png"
        alt="Print Spooler Service Troubleshooting"
        width="100%">
 </p>
@@ -89,7 +89,7 @@ printer's assigned IP address.
 - TCP Port: 9100
 
 <p align="center">
-  <img src="images/05-printer-port.png"
+  <img src="./Screenshots/05-printer-port.png"
        alt="TCP/IP Printer Port Configuration"
        width="100%">
 </p>
@@ -103,7 +103,7 @@ Ready status, an empty print queue, and a
 successfully printed Windows test page.
 
 <p align="center">
-  <img src="images/06-test-page.png"
+  <img src="./Screenshots/06-test-page.png"
        alt="Successful Printer Test Page"
        width="100%">
 </p>
@@ -123,12 +123,3 @@ successfully printed Windows test page.
 | Test Page | Successfully Printed |
 
 ---
-
-## 👨‍💻 Author
-
-**Tbrownexcel**
-
-IT Support | Desktop Support | Networking |
-Hardware Troubleshooting | Quality Assurance
-
-[Visit My GitHub Profile](https://github.com/tbrownexcel)
