@@ -148,8 +148,7 @@ ipconfig /registerdns
 01-network-troubleshooting/
 ├── Diagnose_Connectivity_Issues/
 ├── DIAGNOSE.md
-└── screenshots/
-    ├── 01-ipconfig-all-output.png
+└── ├── 01-ipconfig-all-output.png
     ├── 02-ping-gateway-success.png
     ├── 03-ping-domain-controller.png
     ├── 04-nslookup-dns-test.png
