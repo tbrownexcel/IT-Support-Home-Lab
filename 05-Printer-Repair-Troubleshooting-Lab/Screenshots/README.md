@@ -1,2 +1,5 @@
-Printer Troubleshooting Screenshots
-This folder contains visual evidence of the network troubleshooting process, root cause identification, corrective action, and successful resolution.
+<p align="center">
+  <img src="images/01-printer-offline.png"
+       alt="Printer Offline Troubleshooting"
+       width="85%">
+</p>
