@@ -1,10 +1,6 @@
 
 # 🖨️ Printer Repair & Troubleshooting Lab
 
-![Windows 11](https://img.shields.io/badge/Windows-11-blue)
-![IT Support](https://img.shields.io/badge/IT-Technical%20Support-green)
-![Networking](https://img.shields.io/badge/Networking-TCP%2FIP-orange)
-![Lab](https://img.shields.io/badge/Project-Hands--On%20Lab-purple)
 
 ## 📌 Project Overview
 
